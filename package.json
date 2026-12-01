@@ -1,6 +1,6 @@
 {
   "name": "forward-accessibility-lens",
-  "version": "1.0.9",
+  "version": "1.0.10",
   "description": "A Chrome side-panel extension for practical accessibility inspection.",
   "private": true,
   "license": "MIT",
